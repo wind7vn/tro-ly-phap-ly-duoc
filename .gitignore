@@ -1,0 +1,10 @@
+# Raw PDFs and source zip archives (already OCR'd and indexed into corpus/)
+raw/
+*.zip
+
+# OS & Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.bak

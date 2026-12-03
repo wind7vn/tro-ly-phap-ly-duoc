@@ -1,0 +1,244 @@
+# Danh mục chuẩn hóa bộ văn bản pháp lý dự án (Project-local corpus)
+# Dùng làm nguồn duy nhất cho số hiệu chính thức, hiệu lực và quy tắc trích dẫn.
+documents:
+  - doc_id: "luat-duoc-hop-nhat"
+    file_path: "corpus/01-luat-duoc/luat-duoc-hop-nhat.md"
+    doc_type: "Văn bản hợp nhất (Luật)"
+    doc_number: "VBHN Luật Dược (105/2016/QH13 + 28/2018/QH14 + 44/2024/QH15)"
+    official_citation: "Luật Dược số 105/2016/QH13 (được sửa đổi, bổ sung bởi Luật số 28/2018/QH14 và Luật số 44/2024/QH15)"
+    short_name: "Luật Dược (Hợp nhất 2025)"
+    title: "Luật Dược (Văn bản hợp nhất của Văn phòng Quốc hội - Công báo số 559+560 ngày 19/3/2025)"
+    issuing_agency: "Văn phòng Quốc hội (hợp nhất từ Quốc hội)"
+    issue_date: "2025-03-19"
+    effective_date: "2025-07-01"
+    legal_level: 1
+    status: "consolidated_reference"
+    source_pdf: "raw/00. Luật Dược hợp nhất.pdf"
+    section_count: 120
+    citation_note: "Dùng bản hợp nhất để tra nội dung đang có hiệu lực; khi trích dẫn chính thức phải ghi 'Luật Dược số 105/2016/QH13' và nêu rõ 'được sửa đổi, bổ sung bởi Luật số 44/2024/QH15' đối với các điều/khoản đã sửa đổi."
+    supersedes: []
+    amended_by:
+      - "luat-44-2024-qh15"
+  - doc_id: "luat-44-2024-qh15"
+    file_path: "corpus/01-luat-duoc/luat-44-2024-qh15.md"
+    doc_type: "Luật"
+    doc_number: "44/2024/QH15"
+    official_citation: "Luật số 44/2024/QH15 ngày 21/11/2024 sửa đổi, bổ sung một số điều của Luật Dược"
+    short_name: "Luật sửa đổi Luật Dược 44/2024/QH15"
+    title: "Luật sửa đổi, bổ sung một số điều của Luật Dược"
+    issuing_agency: "Quốc hội"
+    issue_date: "2024-11-21"
+    effective_date: "2025-07-01"
+    legal_level: 1
+    status: "active"
+    source_pdf: "raw/01. Luật Dược số 44_2024_QH15_583839.pdf"
+    section_count: 4
+    citation_note: "Có hiệu lực từ 01/7/2025 (một số quy định tại khoản 2 Điều 3 có hiệu lực từ 01/01/2025). Dùng để đối chiếu chính xác các điều khoản được sửa đổi, bổ sung hoặc bãi bỏ của Luật Dược 105/2016/QH13."
+    supersedes: []
+    amended_by: []
+  - doc_id: "luat-105-2016-qh13"
+    file_path: "corpus/01-luat-duoc/luat-105-2016-qh13.md"
+    doc_type: "Luật"
+    doc_number: "105/2016/QH13"
+    official_citation: "Luật Dược số 105/2016/QH13 ngày 06/4/2016"
+    short_name: "Luật Dược 105/2016/QH13 (bản gốc)"
+    title: "Luật Dược (bản gốc ban hành năm 2016)"
+    issuing_agency: "Quốc hội"
+    issue_date: "2016-04-06"
+    effective_date: "2017-01-01"
+    legal_level: 1
+    status: "amended"
+    source_pdf: "raw/01. Luật dược 105_2016.pdf"
+    section_count: 117
+    citation_note: "Bản gốc 2016 đã được sửa đổi, bổ sung bởi Luật 28/2018/QH14 và Luật 44/2024/QH15. Luôn kiểm tra lại trong luat-duoc-hop-nhat và luat-44-2024-qh15 trước khi trích dẫn."
+    supersedes: []
+    amended_by:
+      - "28/2018/QH14"
+      - "luat-44-2024-qh15"
+  - doc_id: "nd-163-2025-nd-cp"
+    file_path: "corpus/02-nd-163-2025/nd-163-2025-nd-cp.md"
+    doc_type: "Nghị định"
+    doc_number: "163/2025/NĐ-CP"
+    official_citation: "Nghị định số 163/2025/NĐ-CP ngày 29/6/2025 của Chính phủ"
+    short_name: "Nghị định 163/2025/NĐ-CP (Hướng dẫn Luật Dược)"
+    title: "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược"
+    issuing_agency: "Chính phủ"
+    issue_date: "2025-06-29"
+    effective_date: "2025-07-01"
+    legal_level: 2
+    status: "active"
+    source_pdf: "raw/02. NĐ 163_2025_ND-CP_636862.pdf"
+    section_count: 131
+    citation_note: "Thay thế NĐ 54/2017/NĐ-CP, Chương II & khoản 4 Điều 21 NĐ 155/2018/NĐ-CP, NĐ 88/2023/NĐ-CP, khoản 10 Điều 27 NĐ 85/2024/NĐ-CP, Điều 3 NĐ 181/2013/NĐ-CP. Không trích NĐ 54/2017 cũ trừ trường hợp điều khoản chuyển tiếp tại Điều 127."
+    supersedes:
+      - "54/2017/NĐ-CP"
+      - "155/2018/NĐ-CP (Chương II, K4 Đ21)"
+      - "88/2023/NĐ-CP"
+    amended_by: []
+  - doc_id: "nd-163-2025-nd-cp-phu-luc"
+    file_path: "corpus/02-nd-163-2025/nd-163-2025-nd-cp-phu-luc.md"
+    doc_type: "Phụ lục Nghị định"
+    doc_number: "163/2025/NĐ-CP (Phụ lục)"
+    official_citation: "Phụ lục ban hành kèm theo Nghị định số 163/2025/NĐ-CP ngày 29/6/2025 của Chính phủ"
+    short_name: "Phụ lục Nghị định 163/2025/NĐ-CP (Biểu mẫu)"
+    title: "Hệ thống Phụ lục và Biểu mẫu kèm theo Nghị định số 163/2025/NĐ-CP"
+    issuing_agency: "Chính phủ"
+    issue_date: "2025-06-29"
+    effective_date: "2025-07-01"
+    legal_level: 2
+    status: "active"
+    source_pdf: "raw/02. NĐ 163_2025_ND-CP_636862.pdf"
+    section_count: 7
+    citation_note: "Chứa các Phụ lục I, II, III... và biểu mẫu đơn, giấy chứng nhận, phiếu tiếp nhận kèm theo NĐ 163/2025/NĐ-CP (trang 143-288 bản gốc)."
+    supersedes: []
+    amended_by: []
+  - doc_id: "nd-90-2026-nd-cp"
+    file_path: "corpus/03-xu-phat-y-te/nd-90-2026-nd-cp.md"
+    doc_type: "Nghị định"
+    doc_number: "90/2026/NĐ-CP"
+    official_citation: "Nghị định số 90/2026/NĐ-CP ngày 30/3/2026 của Chính phủ"
+    short_name: "Nghị định 90/2026/NĐ-CP (Xử phạt VPHC Y tế)"
+    title: "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực y tế"
+    issuing_agency: "Chính phủ"
+    issue_date: "2026-03-30"
+    effective_date: "2026-05-15"
+    legal_level: 2
+    status: "active"
+    source_pdf: "raw/03. NĐ 90.pdf"
+    section_count: 118
+    citation_note: "Thay thế hoàn toàn Nghị định 117/2020/NĐ-CP (và Điều 2, khoản 1 Điều 3 NĐ 124/2021/NĐ-CP; Điều 2 NĐ 371/2025/NĐ-CP) từ ngày 15/5/2026. TUYỆT ĐỐI không trích nhầm NĐ 117/2020 cũ trừ trường hợp chuyển tiếp tại Điều 116."
+    supersedes:
+      - "117/2020/NĐ-CP"
+      - "124/2021/NĐ-CP (Đ2, K1 Đ3)"
+      - "371/2025/NĐ-CP (Đ2)"
+    amended_by: []
+  - doc_id: "vbhn-tt-02-2018-gpp"
+    file_path: "corpus/04-gpp-gdp/vbhn-tt-02-2018-gpp.md"
+    doc_type: "Văn bản hợp nhất (Thông tư)"
+    doc_number: "VBHN Thông tư 02/2018/TT-BYT (hợp nhất tới TT 11/2025/TT-BYT)"
+    official_citation: "Thông tư số 02/2018/TT-BYT ngày 22/01/2018 của Bộ trưởng Bộ Y tế (được sửa đổi, bổ sung bởi TT 12/2020/TT-BYT, TT 29/2020/TT-BYT và TT 11/2025/TT-BYT)"
+    short_name: "VBHN Thông tư 02/2018/TT-BYT (GPP - Bán lẻ thuốc)"
+    title: "Thông tư quy định về Thực hành tốt cơ sở bán lẻ thuốc (GPP) - Văn bản hợp nhất đến TT 11/2025/TT-BYT"
+    issuing_agency: "Bộ Y tế"
+    issue_date: "2018-01-22"
+    effective_date: "2025-07-01"
+    legal_level: 3
+    status: "consolidated_reference"
+    source_pdf: "raw/0. VBHN TT11 Quy dinh Thuc hanh tot co so ban le thuoc.pdf"
+    section_count: 26
+    citation_note: "LƯU Ý TÊN FILE GỐC: File ghi 'VBHN TT11' vì hợp nhất đến Thông tư 11/2025/TT-BYT ngày 16/5/2025. Khi trích dẫn chuẩn phải ghi 'Thông tư số 02/2018/TT-BYT ngày 22/01/2018 (được sửa đổi, bổ sung bởi Thông tư số 12/2020/TT-BYT, Thông tư số 29/2020/TT-BYT và Thông tư số 11/2025/TT-BYT)'."
+    supersedes: []
+    amended_by:
+      - "12/2020/TT-BYT"
+      - "29/2020/TT-BYT"
+      - "11/2025/TT-BYT"
+  - doc_id: "vbhn-tt-03-2018-gdp"
+    file_path: "corpus/04-gpp-gdp/vbhn-tt-03-2018-gdp.md"
+    doc_type: "Văn bản hợp nhất (Thông tư)"
+    doc_number: "VBHN Thông tư 03/2018/TT-BYT (hợp nhất tới TT 11/2025/TT-BYT)"
+    official_citation: "Thông tư số 03/2018/TT-BYT ngày 09/02/2018 của Bộ trưởng Bộ Y tế (được sửa đổi, bổ sung bởi TT 09/2020/TT-BYT, TT 29/2020/TT-BYT và TT 11/2025/TT-BYT)"
+    short_name: "VBHN Thông tư 03/2018/TT-BYT (GDP - Phân phối thuốc)"
+    title: "Thông tư quy định về Thực hành tốt phân phối thuốc, nguyên liệu làm thuốc (GDP) - Văn bản hợp nhất đến TT 11/2025/TT-BYT"
+    issuing_agency: "Bộ Y tế"
+    issue_date: "2018-02-09"
+    effective_date: "2025-07-01"
+    legal_level: 3
+    status: "consolidated_reference"
+    source_pdf: "raw/0. VBHN TT 03.2018.pdf"
+    section_count: 23
+    citation_note: "Khi trích dẫn chuẩn phải ghi 'Thông tư số 03/2018/TT-BYT ngày 09/02/2018 (được sửa đổi, bổ sung bởi Thông tư số 09/2020/TT-BYT, Thông tư số 29/2020/TT-BYT và Thông tư số 11/2025/TT-BYT)'."
+    supersedes: []
+    amended_by:
+      - "09/2020/TT-BYT"
+      - "29/2020/TT-BYT"
+      - "11/2025/TT-BYT"
+  - doc_id: "nd-131-2020-nd-cp"
+    file_path: "corpus/05-duoc-lam-sang/nd-131-2020-nd-cp.md"
+    doc_type: "Nghị định"
+    doc_number: "131/2020/NĐ-CP"
+    official_citation: "Nghị định số 131/2020/NĐ-CP ngày 02/11/2020 của Chính phủ"
+    short_name: "Nghị định 131/2020/NĐ-CP (Dược lâm sàng)"
+    title: "Nghị định quy định về tổ chức, hoạt động dược lâm sàng của cơ sở khám bệnh, chữa bệnh"
+    issuing_agency: "Chính phủ"
+    issue_date: "2020-11-02"
+    effective_date: "2021-01-01"
+    legal_level: 2
+    status: "active"
+    source_pdf: "raw/04. TT 131_2020_ND-CP_456678.pdf"
+    section_count: 19
+    citation_note: "CẢNH BÁO TÊN FILE GỐC: File gốc đặt tên là '04. TT 131_2020_ND-CP_456678.pdf' nhưng đây là NGHỊ ĐỊNH số 131/2020/NĐ-CP của Chính phủ, KHÔNG phải Thông tư!"
+    supersedes: []
+    amended_by: []
+  - doc_id: "tt-31-2012-tt-byt"
+    file_path: "corpus/05-duoc-lam-sang/tt-31-2012-tt-byt.md"
+    doc_type: "Thông tư"
+    doc_number: "31/2012/TT-BYT"
+    official_citation: "Thông tư số 31/2012/TT-BYT ngày 20/12/2012 của Bộ trưởng Bộ Y tế"
+    short_name: "Thông tư 31/2012/TT-BYT (Hoạt động dược lâm sàng bệnh viện)"
+    title: "Thông tư hướng dẫn hoạt động dược lâm sàng trong bệnh viện"
+    issuing_agency: "Bộ Y tế"
+    issue_date: "2012-12-20"
+    effective_date: "2013-02-04"
+    legal_level: 3
+    status: "active_check_overlap"
+    source_pdf: "raw/04. TT 31_2012_TT-BYT_154186.pdf"
+    section_count: 15
+    citation_note: "Khi áp dụng cần đối chiếu với Nghị định 131/2020/NĐ-CP (cấp hiệu lực cao hơn và ban hành sau); nội dung trái với NĐ 131/2020/NĐ-CP thì ưu tiên áp dụng NĐ 131/2020/NĐ-CP."
+    supersedes: []
+    amended_by: []
+  - doc_id: "qd-2278-qd-byt-2025"
+    file_path: "corpus/06-tthc-van-thu/qd-2278-qd-byt-2025.md"
+    doc_type: "Quyết định"
+    doc_number: "2278/QĐ-BYT"
+    official_citation: "Quyết định số 2278/QĐ-BYT năm 2025 của Bộ trưởng Bộ Y tế"
+    short_name: "Quyết định 2278/QĐ-BYT (Công bố 48 TTHC mới & bãi bỏ theo NĐ 163/2025)"
+    title: "Quyết định về việc công bố thủ tục hành chính mới ban hành/bị bãi bỏ thuộc phạm vi chức năng quản lý của Bộ Y tế quy định tại Nghị định số 163/2025/NĐ-CP"
+    issuing_agency: "Bộ Y tế"
+    issue_date: "2025-07"
+    effective_date: "2025-07-01"
+    legal_level: 4
+    status: "active"
+    source_pdf: "raw/05. quyet-dinh-2278-qd-byt-2025-cong-bo-thu-tuc-hanh-chinh-moi-va-bai-bo-thuoc-bo-y-te.pdf"
+    section_count: 53
+    citation_note: "Công bố 48 TTHC mới (cấp Trung ương và cấp tỉnh/Sở Y tế) và bãi bỏ QĐ 2416/QĐ-BYT (2017), QĐ 7867/QĐ-BYT (2018), QĐ 150/QĐ-BYT (2024). Hiệu lực từ 01/7/2025."
+    supersedes:
+      - "2416/QĐ-BYT"
+      - "7867/QĐ-BYT"
+      - "150/QĐ-BYT"
+    amended_by: []
+  - doc_id: "qd-168-qd-ubnd-2025"
+    file_path: "corpus/06-tthc-van-thu/qd-168-qd-ubnd-2025.md"
+    doc_type: "Quyết định UBND tỉnh"
+    doc_number: "168/QĐ-UBND"
+    official_citation: "Quyết định số 168/QĐ-UBND ngày 04/7/2025 của Ủy ban nhân dân tỉnh Lâm Đồng"
+    short_name: "Quyết định 168/QĐ-UBND (Cơ cấu tổ chức Sở Y tế tỉnh Lâm Đồng)"
+    title: "Quyết định ban hành cơ cấu tổ chức của Sở Y tế tỉnh Lâm Đồng"
+    issuing_agency: "Ủy ban nhân dân tỉnh Lâm Đồng"
+    issue_date: "2025-07-04"
+    effective_date: "2025-07-04"
+    legal_level: 4
+    status: "active"
+    source_pdf: "raw/05. 168 QĐ.pdf"
+    section_count: 4
+    citation_note: "Quy định cơ cấu lãnh đạo, 7 phòng chuyên môn (gồm Phòng Nghiệp vụ Dược, Phòng Kiểm tra - Pháp chế...), 2 Chi cục và các đơn vị sự nghiệp công lập trực thuộc Sở Y tế tỉnh Lâm Đồng (sau sáp nhập Lâm Đồng - Bình Thuận - Đắk Nông)."
+    supersedes: []
+    amended_by: []
+  - doc_id: "nd-30-2020-nd-cp"
+    file_path: "corpus/06-tthc-van-thu/nd-30-2020-nd-cp.md"
+    doc_type: "Nghị định"
+    doc_number: "30/2020/NĐ-CP"
+    official_citation: "Nghị định số 30/2020/NĐ-CP ngày 05/3/2020 của Chính phủ"
+    short_name: "Nghị định 30/2020/NĐ-CP (Công tác văn thư)"
+    title: "Nghị định về công tác văn thư"
+    issuing_agency: "Chính phủ"
+    issue_date: "2020-03-05"
+    effective_date: "2020-03-05"
+    legal_level: 2
+    status: "active"
+    source_pdf: "raw/03. ND30-2020.pdf"
+    section_count: 42
+    citation_note: "Quy định thể thức, kỹ thuật trình bày văn bản hành chính, ký ban hành, quản lý văn bản, lập hồ sơ và con dấu. Thay thế NĐ 110/2004/NĐ-CP và NĐ 09/2010/NĐ-CP."
+    supersedes:
+      - "110/2004/NĐ-CP"
+      - "09/2010/NĐ-CP"
+    amended_by: []
