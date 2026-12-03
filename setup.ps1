@@ -44,6 +44,6 @@ Write-Host ""
 Write-Host "  Cach dung:"
 Write-Host "  1. Mo Antigravity -> Open Folder -> chon thu muc:"
 Write-Host "     $TargetDir"
-Write-Host "  2. Trong o chat, go dau / de chon 1 trong 5 lenh:"
-Write-Host "     /tra-luat  |  /xu-phat  |  /ho-so  |  /gpp  |  /soan-van-ban"
+Write-Host "  2. Trong o chat, go dau / de chon 1 trong 6 lenh:"
+Write-Host "     /tra-luat | /xu-phat | /ho-so | /gpp | /soan-van-ban | /them-luat"
 Write-Host "============================================================" -ForegroundColor Green

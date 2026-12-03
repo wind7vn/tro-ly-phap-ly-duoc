@@ -161,20 +161,15 @@ def cmd_search(conn: sqlite3.Connection, query: str, doc_id: str, sec_type: str,
         """
         return conn.execute(sql, [f"{cols_prefix}: ({match_expr})"] + params + [limit]).fetchall()
 
-    # Try exact accented first, then merge/fallback with ASCII-normalized search
+    # Try exact phrase first (accented, then ASCII), then token AND (accented, then ASCII)
     results = []
     seen_ids = set()
-    try:
-        for r in run_fts(fts_accent, "{title content}"):
-            if r["id"] not in seen_ids:
-                seen_ids.add(r["id"])
-                results.append(r)
-    except sqlite3.OperationalError:
-        pass
 
-    if len(results) < limit:
+    def collect(match_expr: str, cols_prefix: str):
+        if len(results) >= limit or not match_expr:
+            return
         try:
-            for r in run_fts(fts_ascii, "{title_ascii content_ascii}"):
+            for r in run_fts(match_expr, cols_prefix):
                 if r["id"] not in seen_ids:
                     seen_ids.add(r["id"])
                     results.append(r)
@@ -182,6 +177,15 @@ def cmd_search(conn: sqlite3.Connection, query: str, doc_id: str, sec_type: str,
                         break
         except sqlite3.OperationalError:
             pass
+
+    accent_tokens = re.findall(r"[0-9a-zàáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđ]+", query.lower())
+    ascii_tokens = re.findall(r"[0-9a-z]+", strip_accents(query).lower())
+    if len(accent_tokens) >= 2:
+        collect('"' + " ".join(accent_tokens) + '"', "{title content}")
+    if len(ascii_tokens) >= 2:
+        collect('"' + " ".join(ascii_tokens) + '"', "{title_ascii content_ascii}")
+    collect(fts_accent, "{title content}")
+    collect(fts_ascii, "{title_ascii content_ascii}")
 
     # If still empty with strict AND, retry with OR on ASCII tokens
     if not results:

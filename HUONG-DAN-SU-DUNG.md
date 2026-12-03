@@ -8,7 +8,7 @@ Anh/chị **không cần biết lập trình hay gõ lệnh máy tính** — ch�
 
 ## Cách 1: Gõ dấu `/` để chọn nhanh công việc (Khuyên dùng)
 
-Tại ô chat, chỉ cần gõ ký tự **`/`** — danh sách 5 chức năng sẽ hiện ra để anh/chị bấm chọn. Có thể bấm chọn xong nhấn Gửi luôn, **trợ lý sẽ tự hỏi ngược từng ý ngắn gọn** rồi trả kết quả đầy đủ:
+Tại ô chat, chỉ cần gõ ký tự **`/`** — danh sách 6 chức năng sẽ hiện ra để anh/chị bấm chọn. Có thể bấm chọn xong nhấn Gửi luôn, **trợ lý sẽ tự hỏi ngược từng ý ngắn gọn** rồi trả kết quả đầy đủ:
 
 | Gõ lệnh | Chức năng | Ví dụ cách dùng nhanh |
 | :--- | :--- | :--- |
@@ -17,6 +17,7 @@ Tại ô chat, chỉ cần gõ ký tự **`/`** — danh sách 5 chức năng s�
 | **`/gpp`** | **Tra tiêu chuẩn, checklist GPP, GDP & Dược lâm sàng** *(TT 02/2018, TT 03/2018 đến TT 11/2025, NĐ 131/2020)* | `/gpp chu kỳ đánh giá định kỳ nhà thuốc và yêu cầu về diện tích, nhiệt độ` |
 | **`/soan-van-ban`** | **Soạn thảo hoặc kiểm tra lỗi thể thức văn bản** *(NĐ 30/2020 + Cơ cấu Sở Y tế Lâm Đồng QĐ 168)* | `/soan-van-ban công văn Sở Y tế Lâm Đồng nhắc các nhà thuốc nộp hồ sơ đánh giá duy trì GPP định kỳ` |
 | **`/tra-luat`** | **Tra cứu mọi quy định Luật Dược & kiểm tra hiệu lực** *(Luật 105/2016 + Luật 44/2024 + NĐ 163/2025)* | `/tra-luat quy định mới về chuỗi nhà thuốc và bán thuốc qua thương mại điện tử` |
+| **`/them-luat`** | **Thêm văn bản pháp luật mới vào kho tra cứu** *(nhận file PDF kể cả bản scan, file Word `.docx` hoặc văn bản dán trực tiếp)* | `/them-luat` *(kèm kéo thả file PDF/Word vào ô chat hoặc copy vào thư mục `raw`)* |
 
 ---
 

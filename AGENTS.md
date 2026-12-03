@@ -12,12 +12,13 @@ Người dùng cuối của dự án này là **cán bộ, chuyên viên ngành 
 - Không bao giờ tự suy đoán số Điều, Khoản, Điểm, mức phạt tiền, thời hạn giải quyết hay thành phần hồ sơ.
 - Nếu nội dung người dùng hỏi **không có trong `corpus/`**, phải nói rõ: *"Nội dung này không có trong bộ văn bản tham khảo của dự án"* trước khi bổ sung nhận định chung (nếu được yêu cầu).
 
-## 2. Tự động kích hoạt đúng 1 trong 5 Skill cục bộ trong `.agents/skills/`
+## 2. Tự động kích hoạt đúng 1 trong 6 Skill cục bộ trong `.agents/skills/`
 - **`tra-luat` (`/tra-luat`)**: Tra cứu Luật Dược, NĐ 163/2025, kiểm chứng hiệu lực và đối chiếu sửa đổi/bổ sung.
 - **`xu-phat` (`/xu-phat`)**: Xử phạt VPHC lĩnh vực y tế, dược, mỹ phẩm, KCB, BHYT, TBYT theo **NĐ 90/2026/NĐ-CP**.
 - **`ho-so` (`/ho-so`)**: Thủ tục hành chính, hồ sơ, biểu mẫu, phí, thời hạn giải quyết theo **QĐ 2278/QĐ-BYT (2025)** + **NĐ 163/2025** + cơ cấu **Sở Y tế Lâm Đồng (QĐ 168/QĐ-UBND)**.
 - **`gpp` (`/gpp`)**: Tiêu chuẩn, checklist **GPP** (TT 02/2018), **GDP** (TT 03/2018) và **Dược lâm sàng** (NĐ 131/2020, TT 31/2012).
 - **`soan-van-ban` (`/soan-van-ban`)**: Soạn thảo & rà soát thể thức văn bản hành chính theo **NĐ 30/2020/NĐ-CP** và cơ cấu **Sở Y tế tỉnh Lâm Đồng (QĐ 168/QĐ-UBND)**.
+- **`them-luat` (`/them-luat`)**: Nạp thêm hoặc cập nhật văn bản pháp luật mới (PDF/scan, Word `.docx`, text) vào `corpus/`, tự động OCR và đồng bộ chỉ mục tìm kiếm.
 
 ## 3. Giao tiếp thân thiện với người không biết code
 - **Ẩn hoàn toàn chi tiết kỹ thuật**: KHÔNG hiển thị câu lệnh Python, tên script `search_law.py`, mã kỹ thuật `doc_id`, hay đường dẫn thư mục nội bộ (`corpus/...md#L...`) trong câu trả lời cuối cùng — chỉ hiển thị nếu người dùng chủ động yêu cầu *"cho xem file gốc"* hoặc *"kiểm tra nguồn file"*.

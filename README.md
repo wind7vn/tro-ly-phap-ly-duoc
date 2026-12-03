@@ -18,13 +18,14 @@ curl -fsSL https://raw.githubusercontent.com/wind7vn/tro-ly-phap-ly-duoc/main/se
 irm https://raw.githubusercontent.com/wind7vn/tro-ly-phap-ly-duoc/main/setup.ps1 | iex
 ```
 
-Sau khi chạy xong, mở **Antigravity → Open Folder → chọn thư mục `tro-ly-phap-ly-duoc`** (trong thư mục người dùng) rồi gõ dấu **`/`** trong ô chat để sử dụng ngay 5 lệnh:
+Sau khi chạy xong, mở **Antigravity → Open Folder → chọn thư mục `tro-ly-phap-ly-duoc`** (trong thư mục người dùng) rồi gõ dấu **`/`** trong ô chat để sử dụng ngay 6 lệnh:
 
 - `/tra-luat` — Tra cứu Luật Dược (105/2016 + 44/2024), NĐ 163/2025 & đối chiếu hiệu lực
 - `/xu-phat` — Tra cứu mức phạt, phạt bổ sung, khắc phục hậu quả & thẩm quyền theo **NĐ 90/2026/NĐ-CP** (thay thế NĐ 117/2020 từ 15/5/2026)
 - `/ho-so` — Tra cứu thành phần hồ sơ, biểu mẫu, lệ phí & thời hạn **48 TTHC mới** theo **QĐ 2278/QĐ-BYT (2025)** + NĐ 163/2025
 - `/gpp` — Tiêu chuẩn, checklist **GPP** (TT 02/2018 đến TT 11/2025), **GDP** (TT 03/2018 đến TT 11/2025) & **Dược lâm sàng** (NĐ 131/2020, TT 31/2012)
 - `/soan-van-ban` — Soạn thảo & rà soát thể thức văn bản hành chính theo **NĐ 30/2020/NĐ-CP** + cơ cấu **Sở Y tế tỉnh Lâm Đồng (QĐ 168/QĐ-UBND)**
+- `/them-luat` — Nạp thêm văn bản pháp luật mới (PDF/scan, Word `.docx`, text) vào kho tra cứu và tự động cập nhật chỉ mục tìm kiếm
 
 ---
 
