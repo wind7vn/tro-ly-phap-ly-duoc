@@ -2,6 +2,10 @@
 raw/
 *.zip
 
+# Private user documents dropped into can-kiem-tra/ for auditing (keep README.txt only)
+can-kiem-tra/*
+!can-kiem-tra/README.txt
+
 # OS & Python artifacts
 .DS_Store
 Thumbs.db

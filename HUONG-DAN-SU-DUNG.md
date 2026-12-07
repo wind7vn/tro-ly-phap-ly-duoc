@@ -8,10 +8,11 @@ Anh/chị **không cần biết lập trình hay gõ lệnh máy tính** — ch�
 
 ## Cách 1: Gõ dấu `/` để chọn nhanh công việc (Khuyên dùng)
 
-Tại ô chat, chỉ cần gõ ký tự **`/`** — danh sách 6 chức năng sẽ hiện ra để anh/chị bấm chọn. Có thể bấm chọn xong nhấn Gửi luôn, **trợ lý sẽ tự hỏi ngược từng ý ngắn gọn** rồi trả kết quả đầy đủ:
+Tại ô chat, chỉ cần gõ ký tự **`/`** — danh sách 7 chức năng sẽ hiện ra để anh/chị bấm chọn. Có thể bấm chọn xong nhấn Gửi luôn, **trợ lý sẽ tự hỏi ngược từng ý ngắn gọn** rồi trả kết quả đầy đủ:
 
 | Gõ lệnh | Chức năng | Ví dụ cách dùng nhanh |
 | :--- | :--- | :--- |
+| **`/kiem-tra`** | **Kiểm tra 1 hoặc nhiều file PDF / Word xem đã đúng luật chưa** *(tự quét hàng loạt, bắt lỗi trích luật cũ, sai mức phạt, thiếu hồ sơ, sai thể thức)* | Kéo thả 1 hoặc nhiều file PDF vào ô chat + gõ `/kiem-tra` *(hoặc copy cả loạt file vào thư mục `can-kiem-tra` rồi gõ `/kiem-tra`)* |
 | **`/xu-phat`** | **Tra mức phạt & thẩm quyền xử phạt** *(Nghị định 90/2026/NĐ-CP — thay thế NĐ 117/2020)* | `/xu-phat nhà thuốc hộ kinh doanh bán thuốc kê đơn không có đơn vào tháng 6/2026` |
 | **`/ho-so`** | **Tra hồ sơ, biểu mẫu, lệ phí & thời hạn giải quyết TTHC** *(QĐ 2278/QĐ-BYT + NĐ 163/2025)* | `/ho-so cấp mới giấy chứng nhận đủ điều kiện kinh doanh dược cho nhà thuốc tại Sở Y tế Lâm Đồng` |
 | **`/gpp`** | **Tra tiêu chuẩn, checklist GPP, GDP & Dược lâm sàng** *(TT 02/2018, TT 03/2018 đến TT 11/2025, NĐ 131/2020)* | `/gpp chu kỳ đánh giá định kỳ nhà thuốc và yêu cầu về diện tích, nhiệt độ` |
